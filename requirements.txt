@@ -1,0 +1,3 @@
+# PerfPilot Agent uses only the Python standard library for runtime.
+# python-dotenv is optional convenience for loading .env files.
+python-dotenv>=1.0

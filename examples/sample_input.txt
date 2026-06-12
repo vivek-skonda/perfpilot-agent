@@ -1,0 +1,1 @@
+I need to load test SAP IBP planning module. 500 concurrent users, ramp up over 10 minutes, key transactions are plan refresh, data upload, and forecast calculation. OData APIs in the backend.
